@@ -1,0 +1,1 @@
+coinbase-advanced-py>=2.0.0
